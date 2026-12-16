@@ -1,0 +1,9 @@
+# cargo audit (2026-12-05), cargo-audit 0.23.0
+$ cd orchestrator && cargo audit
+      Loaded 1617 security advisories (from ~/.cargo/advisory-db)
+    Scanning Cargo.lock for vulnerabilities (179 crate dependencies)
+[exit 0]
+$ cd orchestrator_v2 && cargo audit
+      Loaded 1617 security advisories (from ~/.cargo/advisory-db)
+    Scanning Cargo.lock for vulnerabilities (179 crate dependencies)
+[exit 0]

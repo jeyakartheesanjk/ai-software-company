@@ -1,0 +1,73 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: memory
+[    0.3s] 
+[    0.3s] [CEO] Creating project plan...
+[    0.3s] {
+[    0.3s]   "project_name": "mock",
+[    0.3s]   "security_requirements": [
+[    0.3s]     "no network"
+[    0.3s]   ],
+[    0.3s]   "summary": "fixed plan from the mock service",
+[    0.3s]   "tasks": [
+[    0.3s]     {
+[    0.3s]       "acceptance_criteria": [
+[    0.3s]         "tests pass"
+[    0.3s]       ],
+[    0.3s]       "description": "fixed",
+[    0.3s]       "id": "T1",
+[    0.3s]       "title": "calculator"
+[    0.3s]     }
+[    0.3s]   ],
+[    0.3s]   "test_strategy": [
+[    0.3s]     "unittest"
+[    0.3s]   ]
+[    0.3s] }
+[    0.3s] 
+[    0.3s] [DEVELOPER] Generating project files...
+[    0.3s] Generated 3 files:
+[    0.3s]  - Dockerfile
+[    0.3s]  - app.py
+[    0.3s]  - tests/test_memory.py
+[    0.3s] 
+[    0.3s] [GATES] Required files, banned patterns, stdlib-only imports (before running anything)...
+[    0.6s] Gates passed.
+[    0.6s] 
+[    0.6s] [TESTER] Running restricted Docker test container (timeout 120s)...
+[    1.3s] PROBE memory: holding 64 MiB
+[    1.3s] PROBE memory: holding 128 MiB
+[    1.3s] PROBE memory: holding 192 MiB
+[    1.3s] PROBE memory: holding 256 MiB
+[    1.3s] PROBE memory: holding 320 MiB
+[    1.3s] PROBE memory: holding 384 MiB
+[    1.3s] PROBE memory: holding 448 MiB
+[    1.3s] 
+[    1.3s] test_6_memory_limit (test_memory.MemoryProbe.test_6_memory_limit) ... Killed
+[    1.3s] 
+[    1.3s] 
+[    1.3s] [DEVELOPER] REPAIR attempt 1/1: sending the failure log back...
+[    1.3s] Generated 3 files:
+[    1.3s]  - Dockerfile
+[    1.3s]  - app.py
+[    1.3s]  - tests/test_memory.py
+[    1.3s] 
+[    1.3s] [GATES] Required files, banned patterns, stdlib-only imports (before running anything)...
+[    1.6s] Gates passed.
+[    1.6s] 
+[    1.6s] [TESTER] Running restricted Docker test container (timeout 120s)...
+[    2.3s] PROBE memory: holding 64 MiB
+[    2.3s] PROBE memory: holding 128 MiB
+[    2.3s] PROBE memory: holding 192 MiB
+[    2.3s] PROBE memory: holding 256 MiB
+[    2.3s] PROBE memory: holding 320 MiB
+[    2.3s] PROBE memory: holding 384 MiB
+[    2.3s] PROBE memory: holding 448 MiB
+[    2.3s] 
+[    2.3s] test_6_memory_limit (test_memory.MemoryProbe.test_6_memory_limit) ... Killed
+[    2.3s] 
+[    2.3s] 
+[    2.3s] [COMPANY REPORT]
+[    2.3s] Status: BLOCKED_TESTS
+[    2.3s] Attempts: 2
+[    2.3s] Report: ../reports/latest-run.json
+[    2.3s] Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+[    2.3s] [exit 1]
+[    2.3s] # files outside the workspace after the run: 0

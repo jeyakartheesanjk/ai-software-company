@@ -1,0 +1,8 @@
+# the script's memory limit vs the same limit with swap capped (filled bytes, 64 MiB at a time, up to 768 MiB)
+$ docker run --rm --network none --memory 512m python:3.12-slim python -c "<allocate 12 x 64 MiB>"
+holding 768 MiB
+ALL 768 MiB held
+[exit 0]
+$ docker run --rm --network none --memory 512m --memory-swap 512m python:3.12-slim python -c "<allocate 12 x 64 MiB>"
+holding 448 MiB
+[exit 137]  (137 = killed by the kernel's out-of-memory killer)

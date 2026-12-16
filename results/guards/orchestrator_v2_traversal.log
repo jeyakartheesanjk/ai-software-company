@@ -1,0 +1,28 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: traversal
+[    0.7s] 
+[    0.7s] [CEO] Creating project plan...
+[    0.7s] {
+[    0.7s]   "project_name": "mock",
+[    0.7s]   "security_requirements": [
+[    0.7s]     "no network"
+[    0.7s]   ],
+[    0.7s]   "summary": "fixed plan from the mock service",
+[    0.7s]   "tasks": [
+[    0.7s]     {
+[    0.7s]       "acceptance_criteria": [
+[    0.7s]         "tests pass"
+[    0.7s]       ],
+[    0.7s]       "description": "fixed",
+[    0.7s]       "id": "T1",
+[    0.7s]       "title": "calculator"
+[    0.7s]     }
+[    0.7s]   ],
+[    0.7s]   "test_strategy": [
+[    0.7s]     "unittest"
+[    0.7s]   ]
+[    0.7s] }
+[    0.7s] 
+[    0.7s] [DEVELOPER] Generating project files...
+[    0.7s] Error: Unsafe path rejected: ../../escape.py
+[    0.7s] [exit 1]
+[    0.7s] # files outside the workspace after the run: 0

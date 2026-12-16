@@ -1,0 +1,72 @@
+[
+ {
+  "model": "qwen2.5-coder:7b",
+  "wall_s": 11.8,
+  "load_s": 0.1,
+  "prompt_tokens": 146,
+  "output_tokens": 212,
+  "tokens_per_s": 26.7,
+  "done_reason": "stop",
+  "content_chars": 927,
+  "whitespace_chars": 220,
+  "thinking_chars": 0,
+  "valid_json": true,
+  "over_180s": false
+ },
+ {
+  "model": "qwen2.5-coder:7b",
+  "wall_s": 15.9,
+  "load_s": 0.1,
+  "prompt_tokens": 146,
+  "output_tokens": 300,
+  "tokens_per_s": 26.1,
+  "done_reason": "stop",
+  "content_chars": 1363,
+  "whitespace_chars": 353,
+  "thinking_chars": 0,
+  "valid_json": true,
+  "over_180s": false
+ },
+ {
+  "model": "qwen2.5-coder:7b",
+  "wall_s": 9.4,
+  "load_s": 0.1,
+  "prompt_tokens": 146,
+  "output_tokens": 178,
+  "tokens_per_s": 26.7,
+  "done_reason": "stop",
+  "content_chars": 773,
+  "whitespace_chars": 178,
+  "thinking_chars": 0,
+  "valid_json": true,
+  "over_180s": false
+ },
+ {
+  "model": "qwen2.5-coder:7b",
+  "wall_s": 16.0,
+  "load_s": 0.1,
+  "prompt_tokens": 146,
+  "output_tokens": 305,
+  "tokens_per_s": 26.5,
+  "done_reason": "stop",
+  "content_chars": 1413,
+  "whitespace_chars": 355,
+  "thinking_chars": 0,
+  "valid_json": true,
+  "over_180s": false
+ },
+ {
+  "model": "qwen2.5-coder:7b",
+  "wall_s": 16.0,
+  "load_s": 0.1,
+  "prompt_tokens": 146,
+  "output_tokens": 304,
+  "tokens_per_s": 26.5,
+  "done_reason": "stop",
+  "content_chars": 1405,
+  "whitespace_chars": 356,
+  "thinking_chars": 0,
+  "valid_json": true,
+  "over_180s": false
+ }
+]

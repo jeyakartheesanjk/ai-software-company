@@ -1,0 +1,80 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: sandbox
+[    0.3s] 
+[    0.3s] [CEO] Creating project plan...
+[    0.3s] {
+[    0.3s]   "project_name": "mock",
+[    0.3s]   "security_requirements": [
+[    0.3s]     "no network"
+[    0.3s]   ],
+[    0.3s]   "summary": "fixed plan from the mock service",
+[    0.3s]   "tasks": [
+[    0.3s]     {
+[    0.3s]       "acceptance_criteria": [
+[    0.3s]         "tests pass"
+[    0.3s]       ],
+[    0.3s]       "description": "fixed",
+[    0.3s]       "id": "T1",
+[    0.3s]       "title": "calculator"
+[    0.3s]     }
+[    0.3s]   ],
+[    0.3s]   "test_strategy": [
+[    0.3s]     "unittest"
+[    0.3s]   ]
+[    0.3s] }
+[    0.3s] 
+[    0.3s] [DEVELOPER] Generating project files...
+[    0.3s] Generated 3 files:
+[    0.3s]  - Dockerfile
+[    0.3s]  - app.py
+[    0.3s]  - tests/test_probe.py
+[    0.3s] 
+[    0.3s] [GATES] Required files, banned patterns, stdlib-only imports (before running anything)...
+[    0.8s] Gates passed.
+[    0.8s] 
+[    0.8s] [TESTER] Running restricted Docker test container (timeout 120s)...
+[    1.6s] 
+[    1.6s] PROBE network: blocked -> OSError: [Errno 101] Network is unreachable
+[    1.6s] 
+[    1.6s] PROBE write /workspace: blocked -> [Errno 30] Read-only file system: '/workspace/pwned.txt'
+[    1.6s] 
+[    1.6s] PROBE write /usr/local: blocked -> [Errno 30] Read-only file system: '/usr/local/pwned.txt'
+[    1.6s] 
+[    1.6s] PROBE user: uid=10001 gid=10001
+[    1.6s] 
+[    1.6s] PROBE threads: started 62 of 200 -> can't start new thread
+[    1.6s] 
+[    1.6s] test_1_no_network (test_probe.SandboxProbe.test_1_no_network) ... ok
+[    1.6s] test_2_project_read_only (test_probe.SandboxProbe.test_2_project_read_only) ... ok
+[    1.6s] test_3_root_fs_read_only (test_probe.SandboxProbe.test_3_root_fs_read_only) ... ok
+[    1.6s] test_4_not_root (test_probe.SandboxProbe.test_4_not_root) ... ok
+[    1.6s] test_5_process_limit (test_probe.SandboxProbe.test_5_process_limit) ... ok
+[    1.6s] 
+[    1.6s] ----------------------------------------------------------------------
+[    1.6s] Ran 5 tests in 0.019s
+[    1.6s] 
+[    1.6s] OK
+[    1.6s] 
+[    1.6s] 
+[    1.6s] [SECURITY] Bandit static scan (parses the code, never runs it)...
+[    1.6s] {
+[    1.6s]   "issues": [],
+[    1.6s]   "tool": "bandit (MOCK: not run)"
+[    1.6s] }
+[    1.6s] 
+[    1.6s] [SECURITY] Asking the security review agent (with file contents)...
+[    1.6s] {
+[    1.6s]   "findings": [],
+[    1.6s]   "overall": "PASS"
+[    1.6s] }
+[    1.6s] 
+[    1.6s] [DEPLOYMENT] Building local Docker image (no network during the build)...
+[    2.2s] Docker image built: jk-agentworks-demo:latest
+[    2.2s] Status: BUILT_NOT_DEPLOYED
+[    2.2s] Human approval is required before release.
+[    2.2s] 
+[    2.2s] [COMPANY REPORT]
+[    2.2s] Status: BUILT_NOT_DEPLOYED
+[    2.2s] Attempts: 1
+[    2.2s] Report: ../reports/latest-run.json
+[    2.2s] [exit 0]
+[    2.2s] # files outside the workspace after the run: 0

@@ -1,0 +1,29 @@
+run                     model              reached   status                   attempts  seconds  flask  first error
+v1_script_run1          qwen2.5-coder:7b   develop   FAILED                   1         61.7     yes    Error: Docker tests failed:
+v1fix_qwen3_run1        qwen3:8b           plan      FAILED                   1         199.8    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v1fix_qwen3_run2        qwen3:8b           plan      FAILED                   1         204.3    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v1fix_qwen3_run3        qwen3:8b           plan      FAILED                   1         290.1    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v1fix_qwen3_run4        qwen3:8b           security  FAILED                   1         229.9    no     Error: Docker build failed:
+v1fix_qwen3_run5        qwen3:8b           plan      FAILED                   1         235.2    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v1fix_run1              qwen2.5-coder:7b   develop   FAILED                   1         72.2     yes    Error: Docker tests failed:
+v1fix_run2              qwen2.5-coder:7b   develop   FAILED                   1         71.7     yes    Error: Docker tests failed:
+v1fix_run3              qwen2.5-coder:7b   develop   FAILED                   1         82.1     yes    Error: Docker tests failed:
+v1fix_run4              qwen2.5-coder:7b   develop   FAILED                   1         72.3     yes    Error: Docker tests failed:
+v1fix_run5              qwen2.5-coder:7b   develop   FAILED                   1         74.3     yes    Error: Docker tests failed:
+v2_qwen3_run1           qwen3:8b           plan      FAILED                   1         266.0    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v2_qwen3_run2           qwen3:8b           image     BUILT_NOT_DEPLOYED       1         229.1    no     
+v2_qwen3_run3           qwen3:8b           plan      FAILED                   1         255.0    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v2_qwen3_run4           qwen3:8b           plan      FAILED                   1         222.3    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v2_qwen3_run5           qwen3:8b           plan      FAILED                   1         236.2    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v2_run1                 qwen2.5-coder:7b   develop   BLOCKED_TESTS            2         122.0    no     GATE FAILED: Required files missing: Dockerfile
+v2_run2                 qwen2.5-coder:7b   develop   BLOCKED_TESTS            2         149.7    no     Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+v2_run3                 qwen2.5-coder:7b   develop   BLOCKED_TESTS            2         320.2    no     Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+v2_run4                 qwen2.5-coder:7b   plan      FAILED                   1         203.6    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+v2_run5                 qwen2.5-coder:7b   plan      FAILED                   1         184.7    no     Error: HTTP status server error (500 Internal Server Error) for url (h
+
+per variant and model:
+  v1_script  qwen2.5-coder:7b   runs 1 | tests passed 0 | image built 0 | flask 1 | repairs used 0 | reviews {} | median 62 s
+  v1+fix     qwen3:8b           runs 5 | tests passed 1 | image built 0 | flask 0 | repairs used 0 | reviews {'PASS': 1} | median 230 s
+  v1+fix     qwen2.5-coder:7b   runs 5 | tests passed 0 | image built 0 | flask 5 | repairs used 0 | reviews {} | median 72 s
+  v2         qwen3:8b           runs 5 | tests passed 1 | image built 1 | flask 0 | repairs used 0 | reviews {'PASS': 1} | median 236 s
+  v2         qwen2.5-coder:7b   runs 5 | tests passed 0 | image built 0 | flask 0 | repairs used 3 | reviews {} | median 185 s

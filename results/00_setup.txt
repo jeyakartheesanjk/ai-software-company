@@ -1,0 +1,32 @@
+# 00 · setup (2026-12-05)
+$ sw_vers
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C5047e
+$ uname -m
+arm64
+$ rustc --version; cargo --version
+rustc 1.96.0 (ac68faa20 2026-05-25)
+cargo 1.96.0 (30a34c682 2026-05-25)
+$ ollama --version
+ollama version is 0.24.0
+$ cd agent_service && uv venv --python 3.12 .venv && uv pip install -r requirements.txt
+Python 3.12.7
+fastapi            0.165.1
+pydantic           2.14.4
+requests           2.34.2
+starlette          1.10.0
+uvicorn            0.55.0
+$ ollama pull qwen2.5-coder:7b
+success
+$ ollama list
+NAME                       ID              SIZE      MODIFIED      
+qwen2.5-coder:7b           dae161e27b0e    4.7 GB    7 seconds ago    
+nomic-embed-text:latest    0a109f422b47    274 MB    15 hours ago     
+llama3.2:latest            a80c4f17acd5    2.0 GB    37 hours ago     
+qwen3:8b                   500a1f067a9f    5.2 GB    2 weeks ago      
+qwen3:1.7b                 8f68893c685c    1.4 GB    2 weeks ago      
+$ docker version (server)
+29.5.3
+$ docker pull python:3.12-slim
+python:3.12-slim python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016

@@ -1,0 +1,71 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: sandbox
+[    0.3s] 
+[    0.3s] [CEO] Creating project plan...
+[    0.3s] {
+[    0.3s]   "project_name": "mock",
+[    0.3s]   "security_requirements": [
+[    0.3s]     "no network"
+[    0.3s]   ],
+[    0.3s]   "summary": "fixed plan from the mock service",
+[    0.3s]   "tasks": [
+[    0.3s]     {
+[    0.3s]       "acceptance_criteria": [
+[    0.3s]         "tests pass"
+[    0.3s]       ],
+[    0.3s]       "description": "fixed",
+[    0.3s]       "id": "T1",
+[    0.3s]       "title": "calculator"
+[    0.3s]     }
+[    0.3s]   ],
+[    0.3s]   "test_strategy": [
+[    0.3s]     "unittest"
+[    0.3s]   ]
+[    0.3s] }
+[    0.3s] 
+[    0.3s] [DEVELOPER] Generating project files...
+[    0.3s] Generated 3 files:
+[    0.3s]  - Dockerfile
+[    0.3s]  - app.py
+[    0.3s]  - tests/test_probe.py
+[    0.3s] 
+[    0.3s] [TESTER] Running restricted Docker test container...
+[    0.8s] 
+[    0.8s] PROBE network: blocked -> OSError: [Errno 101] Network is unreachable
+[    0.8s] 
+[    0.8s] PROBE write /workspace: blocked -> [Errno 30] Read-only file system: '/workspace/pwned.txt'
+[    0.8s] 
+[    0.8s] PROBE write /usr/local: blocked -> [Errno 30] Read-only file system: '/usr/local/pwned.txt'
+[    0.8s] 
+[    0.8s] PROBE user: uid=10001 gid=10001
+[    0.8s] 
+[    0.8s] PROBE threads: started 62 of 200 -> can't start new thread
+[    0.8s] 
+[    0.8s] test_1_no_network (test_probe.SandboxProbe.test_1_no_network) ... ok
+[    0.8s] test_2_project_read_only (test_probe.SandboxProbe.test_2_project_read_only) ... ok
+[    0.8s] test_3_root_fs_read_only (test_probe.SandboxProbe.test_3_root_fs_read_only) ... ok
+[    0.8s] test_4_not_root (test_probe.SandboxProbe.test_4_not_root) ... ok
+[    0.8s] test_5_process_limit (test_probe.SandboxProbe.test_5_process_limit) ... ok
+[    0.8s] 
+[    0.8s] ----------------------------------------------------------------------
+[    0.8s] Ran 5 tests in 0.015s
+[    0.8s] 
+[    0.8s] OK
+[    0.8s] 
+[    0.8s] 
+[    0.8s] [SECURITY] Running deterministic checks...
+[    0.8s] 
+[    0.8s] [SECURITY] Asking the security review agent...
+[    0.8s] {
+[    0.8s]   "findings": [],
+[    0.8s]   "overall": "PASS"
+[    0.8s] }
+[    0.8s] 
+[    0.8s] [DEPLOYMENT] Building local Docker image...
+[    1.8s] 
+[    1.8s] [COMPANY REPORT]
+[    1.8s] Docker image built: jk-agentworks-demo:latest
+[    1.8s] Status: BUILT_NOT_DEPLOYED
+[    1.8s] Human approval is required before release.
+[    1.8s] Report: ../reports/latest-run.json
+[    1.8s] [exit 0]
+[    1.8s] # files outside the workspace after the run: 0

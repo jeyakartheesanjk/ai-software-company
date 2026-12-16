@@ -1,0 +1,7 @@
+model              wall_s  output_tokens  tok/s  done    whitespace  thinking  valid  >180s
+qwen2.5-coder:7b   14.9    271            26.3   stop    283         0         True   False
+qwen2.5-coder:7b   14.8    284            26.4   stop    293         0         True   False
+qwen2.5-coder:7b   11.5    211            25.7   stop    220         0         True   False
+qwen3:8b           52.0    308            21.1   stop    354         3542      True   False
+qwen3:8b           68.2    218            20.4   stop    92          5489      True   False
+qwen3:8b           80.0    255            20.2   stop    297         6416      True   False

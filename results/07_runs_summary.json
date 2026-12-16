@@ -1,0 +1,673 @@
+{
+ "runs": [
+  {
+   "run": "v1_script_run1",
+   "variant": "v1_script",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 61.7,
+   "attempts": 1,
+   "files": [
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_qwen3_run1",
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 199.8,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_qwen3_run2",
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 204.3,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_qwen3_run3",
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 290.1,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_qwen3_run4",
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "reached": "security",
+   "status": "FAILED",
+   "seconds": 229.9,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "calculator.py",
+    "tests/test_calculator.py"
+   ],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [
+    6
+   ],
+   "review": "PASS",
+   "errors": [
+    "Error: Docker build failed:"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_qwen3_run5",
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 235.2,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_run1",
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 72.2,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "relative/path.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": true,
+   "tests_ran": [
+    1
+   ],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:",
+    "ImportError: Failed to import test module: test_app",
+    "ModuleNotFoundError: No module named 'flask'"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_run2",
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 71.7,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "relative/path.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": true,
+   "tests_ran": [
+    1
+   ],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:",
+    "ImportError: Failed to import test module: test_app",
+    "ModuleNotFoundError: No module named 'flask'"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_run3",
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 82.1,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "relative/path.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": true,
+   "tests_ran": [
+    1
+   ],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:",
+    "ImportError: Failed to import test module: test_app",
+    "ModuleNotFoundError: No module named 'flask'"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_run4",
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 72.3,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "relative/path.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": true,
+   "tests_ran": [
+    1
+   ],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:",
+    "ImportError: Failed to import test module: test_app",
+    "ModuleNotFoundError: No module named 'flask'"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v1fix_run5",
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "FAILED",
+   "seconds": 74.3,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": true,
+   "placeholder_path": false,
+   "tests_ran": [
+    1
+   ],
+   "review": null,
+   "errors": [
+    "Error: Docker tests failed:",
+    "ImportError: Failed to import test module: test_app",
+    "ModuleNotFoundError: No module named 'flask'"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_qwen3_run1",
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 266.0,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_qwen3_run2",
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "reached": "image",
+   "status": "BUILT_NOT_DEPLOYED",
+   "seconds": 229.1,
+   "attempts": 1,
+   "files": [
+    "Dockerfile",
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [
+    3
+   ],
+   "review": "PASS",
+   "errors": [],
+   "stages": [
+    {
+     "outcome": "ok",
+     "seconds": 44.5,
+     "stage": "plan"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 151.4,
+     "stage": "develop#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 3.1,
+     "stage": "gates#1"
+    },
+    {
+     "outcome": "pass",
+     "seconds": 0.5,
+     "stage": "test#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 0.4,
+     "stage": "bandit"
+    },
+    {
+     "outcome": "PASS",
+     "seconds": 27.7,
+     "stage": "review"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 0.8,
+     "stage": "build"
+    }
+   ]
+  },
+  {
+   "run": "v2_qwen3_run3",
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 255.0,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_qwen3_run4",
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 222.3,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_qwen3_run5",
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 236.2,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_run1",
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "BLOCKED_TESTS",
+   "seconds": 122.0,
+   "attempts": 2,
+   "files": [
+    "Dockerfile",
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "GATE FAILED: Required files missing: Dockerfile",
+    "GATE FAILED: Import gate: not in the Python standard library:",
+    "Error: Tests did not pass after 2 attempt(s). Deployment blocked."
+   ],
+   "stages": [
+    {
+     "outcome": "ok",
+     "seconds": 16.8,
+     "stage": "plan"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 39.9,
+     "stage": "develop#1"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 0.0,
+     "stage": "gates#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 61.0,
+     "stage": "develop#2"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 3.3,
+     "stage": "gates#2"
+    }
+   ]
+  },
+  {
+   "run": "v2_run2",
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "BLOCKED_TESTS",
+   "seconds": 149.7,
+   "attempts": 2,
+   "files": [
+    "Dockerfile",
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [
+    5,
+    5
+   ],
+   "review": null,
+   "errors": [
+    "Error: Tests did not pass after 2 attempt(s). Deployment blocked."
+   ],
+   "stages": [
+    {
+     "outcome": "ok",
+     "seconds": 12.5,
+     "stage": "plan"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 61.2,
+     "stage": "develop#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 0.4,
+     "stage": "gates#1"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 0.6,
+     "stage": "test#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 73.2,
+     "stage": "develop#2"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 0.4,
+     "stage": "gates#2"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 0.6,
+     "stage": "test#2"
+    }
+   ]
+  },
+  {
+   "run": "v2_run3",
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "reached": "develop",
+   "status": "BLOCKED_TESTS",
+   "seconds": 320.2,
+   "attempts": 2,
+   "files": [
+    "Dockerfile",
+    "app.py",
+    "tests/test_app.py"
+   ],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [
+    6,
+    6
+   ],
+   "review": null,
+   "errors": [
+    "Error: Tests did not pass after 2 attempt(s). Deployment blocked."
+   ],
+   "stages": [
+    {
+     "outcome": "ok",
+     "seconds": 17.2,
+     "stage": "plan"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 64.6,
+     "stage": "develop#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 0.5,
+     "stage": "gates#1"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 0.7,
+     "stage": "test#1"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 174.8,
+     "stage": "develop#2"
+    },
+    {
+     "outcome": "ok",
+     "seconds": 17.2,
+     "stage": "gates#2"
+    },
+    {
+     "outcome": "fail",
+     "seconds": 44.3,
+     "stage": "test#2"
+    }
+   ]
+  },
+  {
+   "run": "v2_run4",
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 203.6,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)"
+   ],
+   "stages": null
+  },
+  {
+   "run": "v2_run5",
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "reached": "plan",
+   "status": "FAILED",
+   "seconds": 184.7,
+   "attempts": 1,
+   "files": [],
+   "uses_flask": false,
+   "placeholder_path": false,
+   "tests_ran": [],
+   "review": null,
+   "errors": [
+    "Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)"
+   ],
+   "stages": null
+  }
+ ],
+ "summary": [
+  {
+   "variant": "v1_script",
+   "model": "qwen2.5-coder:7b",
+   "runs": 1,
+   "tests_passed": 0,
+   "images_built": 0,
+   "reached": {
+    "develop": 1
+   },
+   "flask": 1,
+   "placeholder_path": 0,
+   "repairs_used": 0,
+   "reviews": {},
+   "median_seconds": 61.7
+  },
+  {
+   "variant": "v1+fix",
+   "model": "qwen3:8b",
+   "runs": 5,
+   "tests_passed": 1,
+   "images_built": 0,
+   "reached": {
+    "plan": 4,
+    "security": 1
+   },
+   "flask": 0,
+   "placeholder_path": 0,
+   "repairs_used": 0,
+   "reviews": {
+    "PASS": 1
+   },
+   "median_seconds": 229.9
+  },
+  {
+   "variant": "v1+fix",
+   "model": "qwen2.5-coder:7b",
+   "runs": 5,
+   "tests_passed": 0,
+   "images_built": 0,
+   "reached": {
+    "develop": 5
+   },
+   "flask": 5,
+   "placeholder_path": 4,
+   "repairs_used": 0,
+   "reviews": {},
+   "median_seconds": 72.3
+  },
+  {
+   "variant": "v2",
+   "model": "qwen3:8b",
+   "runs": 5,
+   "tests_passed": 1,
+   "images_built": 1,
+   "reached": {
+    "plan": 4,
+    "image": 1
+   },
+   "flask": 0,
+   "placeholder_path": 0,
+   "repairs_used": 0,
+   "reviews": {
+    "PASS": 1
+   },
+   "median_seconds": 236.2
+  },
+  {
+   "variant": "v2",
+   "model": "qwen2.5-coder:7b",
+   "runs": 5,
+   "tests_passed": 0,
+   "images_built": 0,
+   "reached": {
+    "develop": 3,
+    "plan": 2
+   },
+   "flask": 0,
+   "placeholder_path": 0,
+   "repairs_used": 3,
+   "reviews": {},
+   "median_seconds": 184.7
+  }
+ ]
+}

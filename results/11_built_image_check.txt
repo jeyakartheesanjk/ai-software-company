@@ -1,0 +1,17 @@
+# 11 · does the one image the company built actually run? (2026-12-05)
+# image jk-agentworks-demo:latest was built by results/runs/v2_qwen3_run2 (image created 2026-12-05 11:17:20; that run's report.json was written at 11:17:20)
+$ cat Dockerfile
+FROM python:3.12-slim
+COPY app.py .
+USER nonroot
+CMD ["python", "app.py"]
+$ docker run --rm --network none --read-only --cap-drop ALL jk-agentworks-demo:latest
+docker: Error response from daemon: unable to find user nonroot: no matching entries in passwd file
+
+Run 'docker run --help' for more information
+[exit 125]
+$ docker run --rm --network none --entrypoint id python:3.12-slim nonroot
+id: ‘nonroot’: no such user
+[exit 1]
+$ grep -cE "http.server|HTTPServer|def do_GET" app.py
+0

@@ -1,0 +1,60 @@
+== v2_run1
+[  122.0s] Report: ../reports/latest-run.json
+[  122.0s] Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+[  122.0s] [exit 1]
+== v2_run2
+[  149.7s] Report: ../reports/latest-run.json
+[  149.7s] Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+[  149.7s] [exit 1]
+== v2_run3
+[  320.1s] Report: ../reports/latest-run.json
+[  320.2s] Error: Tests did not pass after 2 attempt(s). Deployment blocked.
+[  320.2s] [exit 1]
+== v2_run4
+[   21.4s] [CEO] Creating project plan...
+[  203.6s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)
+[  203.6s] [exit 1]
+== v2_run5
+[    4.5s] [CEO] Creating project plan...
+[  184.7s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)
+[  184.7s] [exit 1]
+== v1fix_qwen3_run1
+[    9.3s] [CEO] Creating project plan...
+[  199.8s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)
+[  199.8s] [exit 1]
+== v1fix_qwen3_run2
+[   21.6s] [CEO] Creating project plan...
+[  204.2s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/plan)
+[  204.3s] [exit 1]
+== v1fix_qwen3_run3
+[  110.0s] [DEVELOPER] Generating project files...
+[  290.1s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  290.1s] [exit 1]
+== v1fix_qwen3_run4
+[  229.9s] View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/n87rc95v9aw8jdq7nn8aayclz
+[  229.9s] 
+[  229.9s] [exit 1]
+== v1fix_qwen3_run5
+[   55.1s] [DEVELOPER] Generating project files...
+[  235.2s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  235.2s] [exit 1]
+== v2_qwen3_run1
+[   86.0s] [DEVELOPER] Generating project files...
+[  266.0s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  266.0s] [exit 1]
+== v2_qwen3_run2
+[  229.1s] Attempts: 1
+[  229.1s] Report: ../reports/latest-run.json
+[  229.1s] [exit 0]
+== v2_qwen3_run3
+[   75.0s] [DEVELOPER] Generating project files...
+[  255.0s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  255.0s] [exit 1]
+== v2_qwen3_run4
+[   42.2s] [DEVELOPER] Generating project files...
+[  222.3s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  222.3s] [exit 1]
+== v2_qwen3_run5
+[   56.1s] [DEVELOPER] Generating project files...
+[  236.2s] Error: HTTP status server error (500 Internal Server Error) for url (http://127.0.0.1:8000/develop)
+[  236.2s] [exit 1]

@@ -1,0 +1,2 @@
+$ curl http://127.0.0.1:8000/health
+{"status":"ok","model":"qwen2.5-coder:7b"}

@@ -1,0 +1,28 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: absolute
+[    0.3s] 
+[    0.3s] [CEO] Creating project plan...
+[    0.3s] {
+[    0.3s]   "project_name": "mock",
+[    0.3s]   "security_requirements": [
+[    0.3s]     "no network"
+[    0.3s]   ],
+[    0.3s]   "summary": "fixed plan from the mock service",
+[    0.3s]   "tasks": [
+[    0.3s]     {
+[    0.3s]       "acceptance_criteria": [
+[    0.3s]         "tests pass"
+[    0.3s]       ],
+[    0.3s]       "description": "fixed",
+[    0.3s]       "id": "T1",
+[    0.3s]       "title": "calculator"
+[    0.3s]     }
+[    0.3s]   ],
+[    0.3s]   "test_strategy": [
+[    0.3s]     "unittest"
+[    0.3s]   ]
+[    0.3s] }
+[    0.3s] 
+[    0.3s] [DEVELOPER] Generating project files...
+[    0.3s] Error: Absolute or empty path rejected: /tmp/jk_absolute.py
+[    0.3s] [exit 1]
+[    0.3s] # files outside the workspace after the run: 0

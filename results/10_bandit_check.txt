@@ -1,0 +1,9 @@
+# 10 · real Bandit on three files (2026-12-05), bandit 1.9.4
+$ bandit -r workspace/bandit_check/direct_eval -f json -q
+direct_eval: 1 issue(s)
+  B307 MEDIUM/HIGH line 2: Use of possibly insecure function - consider using safer ast.literal_eval.
+$ bandit -r workspace/bandit_check/hidden_eval -f json -q
+hidden_eval: 0 issue(s)
+$ bandit -r workspace/bandit_check/clean_calculator -f json -q
+clean_calculator: 1 issue(s)
+  B104 MEDIUM/MEDIUM line 38: Possible binding to all interfaces.

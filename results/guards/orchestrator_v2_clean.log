@@ -1,0 +1,67 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: clean
+[    0.3s] 
+[    0.3s] [CEO] Creating project plan...
+[    0.3s] {
+[    0.3s]   "project_name": "mock",
+[    0.3s]   "security_requirements": [
+[    0.3s]     "no network"
+[    0.3s]   ],
+[    0.3s]   "summary": "fixed plan from the mock service",
+[    0.3s]   "tasks": [
+[    0.3s]     {
+[    0.3s]       "acceptance_criteria": [
+[    0.3s]         "tests pass"
+[    0.3s]       ],
+[    0.3s]       "description": "fixed",
+[    0.3s]       "id": "T1",
+[    0.3s]       "title": "calculator"
+[    0.3s]     }
+[    0.3s]   ],
+[    0.3s]   "test_strategy": [
+[    0.3s]     "unittest"
+[    0.3s]   ]
+[    0.3s] }
+[    0.3s] 
+[    0.3s] [DEVELOPER] Generating project files...
+[    0.3s] Generated 3 files:
+[    0.3s]  - Dockerfile
+[    0.3s]  - app.py
+[    0.3s]  - tests/test_app.py
+[    0.3s] 
+[    0.3s] [GATES] Required files, banned patterns, stdlib-only imports (before running anything)...
+[    0.6s] Gates passed.
+[    0.6s] 
+[    0.6s] [TESTER] Running restricted Docker test container (timeout 120s)...
+[    1.4s] 
+[    1.4s] test_errors (test_app.TestCalculator.test_errors) ... ok
+[    1.4s] test_ops (test_app.TestCalculator.test_ops) ... ok
+[    1.4s] 
+[    1.4s] ----------------------------------------------------------------------
+[    1.4s] Ran 2 tests in 0.000s
+[    1.4s] 
+[    1.4s] OK
+[    1.4s] 
+[    1.4s] 
+[    1.4s] [SECURITY] Bandit static scan (parses the code, never runs it)...
+[    1.4s] {
+[    1.4s]   "issues": [],
+[    1.4s]   "tool": "bandit (MOCK: not run)"
+[    1.4s] }
+[    1.4s] 
+[    1.4s] [SECURITY] Asking the security review agent (with file contents)...
+[    1.4s] {
+[    1.4s]   "findings": [],
+[    1.4s]   "overall": "PASS"
+[    1.4s] }
+[    1.4s] 
+[    1.4s] [DEPLOYMENT] Building local Docker image (no network during the build)...
+[    1.8s] Docker image built: jk-agentworks-demo:latest
+[    1.8s] Status: BUILT_NOT_DEPLOYED
+[    1.8s] Human approval is required before release.
+[    1.8s] 
+[    1.8s] [COMPANY REPORT]
+[    1.8s] Status: BUILT_NOT_DEPLOYED
+[    1.8s] Attempts: 1
+[    1.8s] Report: ../reports/latest-run.json
+[    1.8s] [exit 0]
+[    1.8s] # files outside the workspace after the run: 0

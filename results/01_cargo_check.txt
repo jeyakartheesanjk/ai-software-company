@@ -1,0 +1,14 @@
+$ cargo check
+    Updating crates.io index
+     Locking 178 packages to latest Rust 1.96.0 compatible versions
+      Adding reqwest v0.12.28 (available: v0.13.5)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 22.84s
+real 22.92
+user 39.83
+sys 16.12
+[exit 0]
+name = "anyhow"	version = "1.0.105"
+name = "reqwest"	version = "0.12.28"
+name = "serde"	version = "1.0.229"
+name = "serde_json"	version = "1.0.154"
+name = "tokio"	version = "1.54.1"

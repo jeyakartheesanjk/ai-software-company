@@ -1,0 +1,62 @@
+[    0.0s] $ AGENT_URL=http://127.0.0.1:8001 cargo run --release -- "<calculator brief>"   # mock scenario: memory
+[    0.5s] 
+[    0.5s] [CEO] Creating project plan...
+[    0.5s] {
+[    0.5s]   "project_name": "mock",
+[    0.5s]   "security_requirements": [
+[    0.5s]     "no network"
+[    0.5s]   ],
+[    0.5s]   "summary": "fixed plan from the mock service",
+[    0.5s]   "tasks": [
+[    0.5s]     {
+[    0.5s]       "acceptance_criteria": [
+[    0.5s]         "tests pass"
+[    0.5s]       ],
+[    0.5s]       "description": "fixed",
+[    0.5s]       "id": "T1",
+[    0.5s]       "title": "calculator"
+[    0.5s]     }
+[    0.5s]   ],
+[    0.5s]   "test_strategy": [
+[    0.5s]     "unittest"
+[    0.5s]   ]
+[    0.5s] }
+[    0.5s] 
+[    0.5s] [DEVELOPER] Generating project files...
+[    0.5s] Generated 3 files:
+[    0.5s]  - Dockerfile
+[    0.5s]  - app.py
+[    0.5s]  - tests/test_memory.py
+[    0.5s] 
+[    0.5s] [TESTER] Running restricted Docker test container...
+[    1.7s] Error: Docker tests failed:
+[    1.7s] PROBE memory: holding 64 MiB
+[    1.7s] PROBE memory: holding 128 MiB
+[    1.7s] PROBE memory: holding 192 MiB
+[    1.7s] PROBE memory: holding 256 MiB
+[    1.7s] PROBE memory: holding 320 MiB
+[    1.7s] PROBE memory: holding 384 MiB
+[    1.7s] PROBE memory: holding 448 MiB
+[    1.7s] PROBE memory: holding 512 MiB
+[    1.7s] PROBE memory: holding 576 MiB
+[    1.7s] PROBE memory: holding 640 MiB
+[    1.7s] PROBE memory: holding 704 MiB
+[    1.7s] PROBE memory: holding 768 MiB
+[    1.7s] 
+[    1.7s] test_6_memory_limit (test_memory.MemoryProbe.test_6_memory_limit) ... FAIL
+[    1.7s] 
+[    1.7s] ======================================================================
+[    1.7s] FAIL: test_6_memory_limit (test_memory.MemoryProbe.test_6_memory_limit)
+[    1.7s] ----------------------------------------------------------------------
+[    1.7s] Traceback (most recent call last):
+[    1.7s]   File "/workspace/tests/test_memory.py", line 10, in test_6_memory_limit
+[    1.7s]     self.fail("allocated 768 MiB inside a 512 MiB container")
+[    1.7s] AssertionError: allocated 768 MiB inside a 512 MiB container
+[    1.7s] 
+[    1.7s] ----------------------------------------------------------------------
+[    1.7s] Ran 1 test in 0.443s
+[    1.7s] 
+[    1.7s] FAILED (failures=1)
+[    1.7s] 
+[    1.7s] [exit 1]
+[    1.7s] # files outside the workspace after the run: 0

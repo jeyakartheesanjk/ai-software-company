@@ -1,0 +1,146 @@
+INFO:     Started server process [6327]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56930 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56931 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56934 - "POST /plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56934 - "POST /develop HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 540, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 638, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 1428, in getresponse
+    response.begin()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 331, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/http/client.py", line 292, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/util/util.py", line 39, in reraise
+    raise value
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 542, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=read_timeout)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 373, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 407, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1229, in __call__
+    await self._native_telemetry(
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 429, in __call__
+    await app(
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 2930, in app
+    await route.handle(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 1376, in handle
+    await super().handle(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/routing.py", line 289, in handle
+    await self.app(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 176, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 162, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 763, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 384, in run_endpoint_function
+    return await run_in_threadpool(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service_v2/main.py", line 129, in develop
+    result = parse_json_response(call_llm(system, user))
+                                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service_v2/main.py", line 58, in call_llm
+    response = requests.post(
+               ^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/api.py", line 134, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/Downloads/Code with JK/ai-software-company/project/jk-agentworks/agent_service/.venv/lib/python3.12/site-packages/requests/adapters.py", line 742, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPConnectionPool(host='localhost', port=11434): Read timed out. (read timeout=180)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6327]
